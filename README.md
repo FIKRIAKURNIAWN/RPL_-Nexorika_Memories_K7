@@ -324,6 +324,7 @@ Aplikasi disarankan di-deploy ke **Vercel** dengan mengarahkan **Root Directory*
 - [x] [Class Diagram](./class_diagram_nexorika_dengan_deskripsi.pdf) — [Penjelasan](./Penjelasan%20Class%20Diagram%20Nexorika.pdf)
 - [x] [Object Diagram](./object_diagram_nexorika_dengan_deskripsi.pdf) — [Penjelasan](./Penjelasan%20Object%20Diagram%20Nexorika.pdf)
 - [x] [Deployment Diagram](./Penjelasan-DeploymentDiagram-Nexorika%20v2.pdf)
+- [x] [Laporan Pengujian Perangkat Lunak (White Box & Black Box)](./Documents/Pengujian/Laporan_Pengujian_WhiteBox_BlackBox_Nexorika.pdf)
 - [x] [Panduan Teknis Aplikasi](./digital-yearbook/README.md)
 
 > Catatan: sebagian diagram memiliki lebih dari satu versi (file terpisah). File `SRS_SIPARKIR_Digital.docx` tidak terkait dengan proyek Nexorika.
